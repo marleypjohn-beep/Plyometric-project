@@ -1,23 +1,184 @@
 [
   {
+    "objectID": "explore.html",
+    "href": "explore.html",
+    "title": "Explore",
+    "section": "",
+    "text": "This page lets visitors explore published research data from a randomized controlled trial of youth male soccer players. The study compared a 12-week plyometric jump training program with a control group and categorized players by estimated maturity status before or after peak height velocity (PHV). No new participant data were collected for this project.\nFor each participant and test, I averaged the available attempts before and after the intervention. The table contains paired values for nine performance tests. Its A01–A37 labels are temporary row labels created for filtering; the source dataset does not identify participants by name or ID. For sprint, L-run, and drop-jump contact time, lower values indicate faster performance. Other measures are shown in their recorded units."
+  },
+  {
+    "objectID": "explore.html#study-data",
+    "href": "explore.html#study-data",
+    "title": "Explore",
+    "section": "",
+    "text": "This page lets visitors explore published research data from a randomized controlled trial of youth male soccer players. The study compared a 12-week plyometric jump training program with a control group and categorized players by estimated maturity status before or after peak height velocity (PHV). No new participant data were collected for this project.\nFor each participant and test, I averaged the available attempts before and after the intervention. The table contains paired values for nine performance tests. Its A01–A37 labels are temporary row labels created for filtering; the source dataset does not identify participants by name or ID. For sprint, L-run, and drop-jump contact time, lower values indicate faster performance. Other measures are shown in their recorded units."
+  },
+  {
+    "objectID": "explore.html#interactive-performance-graph",
+    "href": "explore.html#interactive-performance-graph",
+    "title": "Explore",
+    "section": "Interactive performance graph",
+    "text": "Interactive performance graph\nUse the dropdowns to filter the graph and table by test, training group, and participant. Hover over or keyboard-focus a participant’s line or point to see their before, after, and change values.\n\n\nPerformance test Loading tests…  Training group  All groups Control Plyometric training (PJT)   Athlete (generated row label) All athletes \n\n\nControl Plyometric training (PJT) Pre-PHV group mean Post-PHV group mean\n\n\n\nInteractive performance graph\n\nLoading the paired participant data.\n\n\nLoad the data to explore individual results.\n\n\nLoading the paired performance data…"
+  },
+  {
+    "objectID": "explore.html#searchable-data-table",
+    "href": "explore.html#searchable-data-table",
+    "title": "Explore",
+    "section": "Searchable data table",
+    "text": "Searchable data table\nThe dropdown filters above also apply to this table. Search within the currently selected rows by athlete label, test, group, or maturity.\n\nSearch data  \n\n\nLoading table data…\n\n\n\n\n\n\nAthlete label\n\n\nMaturity\n\n\nTraining group\n\n\nPerformance test\n\n\nUnit\n\n\nBefore\n\n\nAfter\n\n\nChange (after - before)\n\n\n\n\n\n\n\nDownload the paired performance data as CSV.\n\nSources\n\nHolík et al. (2026), PLOS ONE\nStudy dataset on Zenodo\nCoach Athletics: four plyometric studies for track-and-field coaches\nBackground research on PubMed Central"
+  },
+  {
+    "objectID": "jump-performance.html",
+    "href": "jump-performance.html",
+    "title": "Jump Performance",
+    "section": "",
+    "text": "This page analyzes published research data, not measurements I collected. The source is the original study and its Zenodo dataset.\nFor each participant, I averaged the available trials at each time point. Improvement is calculated as after minus before, in centimeters. The graphs include participants with paired measurements and separate the control and plyometric jump training (PJT) groups by maturity status (pre- or post-PHV)."
+  },
+  {
+    "objectID": "jump-performance.html#vertical-jump-countermovement-jump",
+    "href": "jump-performance.html#vertical-jump-countermovement-jump",
+    "title": "Jump Performance",
+    "section": "Vertical jump: countermovement jump",
+    "text": "Vertical jump: countermovement jump\nEach light line connects one participant’s before and after average. The dark line shows that group’s average.\n\n\n\nParticipant-level countermovement jump height before and after training, separated by maturity and training group."
+  },
+  {
+    "objectID": "jump-performance.html#broad-jump",
+    "href": "jump-performance.html#broad-jump",
+    "title": "Jump Performance",
+    "section": "Broad jump",
+    "text": "Broad jump\n\n\n\nParticipant-level broad jump distance before and after training, separated by maturity and training group."
+  },
+  {
+    "objectID": "jump-performance.html#distribution-of-individual-changes",
+    "href": "jump-performance.html#distribution-of-individual-changes",
+    "title": "Jump Performance",
+    "section": "Distribution of individual changes",
+    "text": "Distribution of individual changes\nEach dot represents one participant’s change; diamonds show group means. The dashed vertical line at zero marks no change. Positive values mean a higher CMJ or farther broad jump after the study period; negative values mean a lower value.\n\n\n\nIndividual changes in countermovement jump height and broad jump distance, by maturity and training group."
+  },
+  {
+    "objectID": "jump-performance.html#group-summaries",
+    "href": "jump-performance.html#group-summaries",
+    "title": "Jump Performance",
+    "section": "Group summaries",
+    "text": "Group summaries\nValues are group means of participant-level trial averages. “Improved” counts participants whose after-minus-before change was greater than zero.\n\n\n\n\n\n\n\n\n\n\n\n\nMaturity group\nTraining group\nn\nCMJ before → after (cm)\nCMJ improved\nBroad jump before → after (cm)\nBroad jump improved\n\n\n\n\nPre-PHV\nControl\n7\n17.26 → 17.96\n4/7\n152.36 → 157.07\n5/7\n\n\nPre-PHV\nPJT\n10\n21.58 → 22.52\n8/10\n166.15 → 179.10\n9/10\n\n\nPost-PHV\nControl\n10\n31.23 → 31.96\n6/10\n224.25 → 230.45\n8/10\n\n\nPost-PHV\nPJT\n10\n31.75 → 32.85\n8/10\n220.95 → 233.00\n9/10\n\n\n\nThese are descriptive comparisons, and individual results vary within every group. The study reported no significant time-by-intervention-by-maturity interaction for any outcome; the observed changes alone do not show that PJT caused the differences."
+  },
+  {
+    "objectID": "speed-agility.html",
+    "href": "speed-agility.html",
+    "title": "Speed & Agility",
+    "section": "",
+    "text": "This page analyzes published research data, not measurements I collected. The source is the original study and its Zenodo dataset.\nLower times mean better performance. For each participant, I averaged the available trials at each time point. Each light line connects one participant’s before and after average; the dark line shows the group mean. Panels separate the control and plyometric jump training (PJT) groups by maturity status. PHV means peak height velocity; the PJT group received additional plyometric sessions, while the control group continued usual soccer training."
+  },
+  {
+    "objectID": "speed-agility.html#meter-sprint",
+    "href": "speed-agility.html#meter-sprint",
+    "title": "Speed & Agility",
+    "section": "20-meter sprint",
+    "text": "20-meter sprint\nSprint times are measured in seconds.\n\n\n\nParticipant-level 20-meter sprint times before and after the study, by maturity and training group."
+  },
+  {
+    "objectID": "speed-agility.html#change-of-direction-l-run",
+    "href": "speed-agility.html#change-of-direction-l-run",
+    "title": "Speed & Agility",
+    "section": "Change of direction: L-run",
+    "text": "Change of direction: L-run\nThe L-run assesses change-of-direction performance. Times are measured in seconds.\n\n\n\nParticipant-level L-run times before and after the study, by maturity and training group."
+  },
+  {
+    "objectID": "speed-agility.html#group-summaries",
+    "href": "speed-agility.html#group-summaries",
+    "title": "Speed & Agility",
+    "section": "Group summaries",
+    "text": "Group summaries\nChanges are calculated as after minus before, in seconds; a negative change means a faster time. “Faster” counts participants whose time decreased.\n\n\n\n\n\n\n\n\n\n\n\n\nMaturity group\nTraining group\nn\nSprint before → after (s)\nFaster\nL-run before → after (s)\nFaster\n\n\n\n\nPre-PHV\nControl\n7\n4.23 → 4.13\n7/7\n7.17 → 6.94\n5/7\n\n\nPre-PHV\nPJT\n10\n3.95 → 3.77\n10/10\n6.83 → 6.46\n9/10\n\n\nPost-PHV\nControl\n10\n3.27 → 3.23\n7/10\n5.89 → 5.63\n9/10\n\n\nPost-PHV\nPJT\n10\n3.36 → 3.23\n8/10\n5.94 → 5.70\n9/10\n\n\n\nThese are descriptive paired comparisons. They show individual and group changes, but by themselves do not establish that PJT caused the changes."
+  },
+  {
+    "objectID": "training-methods.html",
+    "href": "training-methods.html",
+    "title": "Training & Methods",
+    "section": "",
+    "text": "Plyometric exercises use a quick transition from landing or lowering (the stretch phase) to a powerful jump (the shortening phase). The study’s program used varied jumps to practice producing force quickly."
+  },
+  {
+    "objectID": "training-methods.html#what-is-plyometric-training",
+    "href": "training-methods.html#what-is-plyometric-training",
+    "title": "Training & Methods",
+    "section": "",
+    "text": "Plyometric exercises use a quick transition from landing or lowering (the stretch phase) to a powerful jump (the shortening phase). The study’s program used varied jumps to practice producing force quickly."
+  },
+  {
+    "objectID": "training-methods.html#data-source",
+    "href": "training-methods.html#data-source",
+    "title": "Training & Methods",
+    "section": "Data source",
+    "text": "Data source\nThis project analyzes published research data; I did not recruit participants or conduct the study’s training or testing. The data are from the original paper and its Zenodo dataset."
+  },
+  {
+    "objectID": "training-methods.html#the-studys-training-program",
+    "href": "training-methods.html#the-studys-training-program",
+    "title": "Training & Methods",
+    "section": "The study’s training program",
+    "text": "The study’s training program\nWithin each maturity group (pre- or post-peak height velocity, PHV), participants were randomly assigned to plyometric jump training (PJT) or control. The PJT group completed the added jump program; the control group continued regular soccer training without it.\nThe PJT program lasted 12 weeks, with two sessions per week during the competitive season. Sessions followed a dynamic warm-up, lasted about 20 minutes, were led by one professional coach, and were held outdoors on natural grass. Sessions were separated by at least 48 hours.\nThe paper’s four phases progressed from exercises with longer ground contact toward faster, more intense jumping. Examples in its training tables include forward, backward, and lateral pogos; standing hops; fast skipping; countermovement and broad jumps; mini-hurdle hops; lateral bounds; consecutive horizontal jumps; and unilateral triple jumps. The program used bilateral and unilateral exercises in different directions. Rest intervals were 60 seconds in phases 1 and 2, and 90 seconds in phases 3 and 4."
+  },
+  {
+    "objectID": "training-methods.html#participants",
+    "href": "training-methods.html#participants",
+    "title": "Training & Methods",
+    "section": "Participants",
+    "text": "Participants\nThe researchers recruited 45 male soccer players aged 10–18; 37 were included in the final analysis. Players had at least two years of organized soccer experience and regularly attended at least three soccer sessions each week. Of the 37 analyzed players, 20 were post-PHV and 17 were pre-PHV. The post-PHV group included 10 PJT and 10 control players; the pre-PHV group included 10 PJT and 7 control players. PHV status was estimated from age and body measurements using the Mirwald method."
+  },
+  {
+    "objectID": "training-methods.html#how-performance-was-measured",
+    "href": "training-methods.html#how-performance-was-measured",
+    "title": "Training & Methods",
+    "section": "How performance was measured",
+    "text": "How performance was measured\nPlayers completed performance testing both before (T1) and after (T2) the program. Tests and measurements in the dataset were:\n\n20-meter sprint time (seconds)\nL-run change-of-direction time (seconds)\nBroad-jump distance and unilateral triple-jump distance for each leg (centimeters)\nCMJ height (centimeters)\nDrop-jump contact time (seconds) and jump height (centimeters)\nRelative leg stiffness from repeated hops (kilonewtons per meter)\n\nFor the CMJ, players kept their hands on their hips and performed three maximal jumps on force platforms, with one minute of rest between attempts; the average jump height was used. For the leg-stiffness test, players completed 20 submaximal hops, and the middle 10 were analyzed. Testing took place indoors between 9:30 a.m. and noon, with a 15-minute warm-up and at least three minutes of rest between tests."
+  },
+  {
+    "objectID": "training-methods.html#reported-study-timeline",
+    "href": "training-methods.html#reported-study-timeline",
+    "title": "Training & Methods",
+    "section": "Reported study timeline",
+    "text": "Reported study timeline\n\n\n\n\nFamiliarization\n\n\nAbout one week before baseline testing. The article does not give the calendar date.\n\n\n\n\nBaseline tests (T1)\n\n\nPerformance was measured before the intervention. The exact test date is not reported.\n\n\n\n\n12-week training period\n\n\nPJT took place twice weekly for 12 weeks.\n\n\n\n\nPost-intervention tests (T2)\n\n\nPerformance was measured after the intervention. The exact test date is not reported.\n\n\n\nReported overall study period: May 13–August 16, 2024. The paper does not give calendar dates for the individual testing sessions or training sessions, so none are inferred here. For full methods, see the original paper and the published dataset."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
+    "title": "Home",
+    "section": "",
+    "text": "What if the key to running faster and jumping higher was hidden in just a few months of explosive training?\nThis project investigates how plyometric jump training relates to jump performance in youth soccer players, and whether results differ by biological maturity. Published research will help guide a progressive six-month training plan.\nResearch question: How does 12 weeks of plyometric jump training affect countermovement jump height in youth male soccer players, and does the change differ before and after peak height velocity (PHV)?"
+  },
+  {
+    "objectID": "index.html#featured-result-countermovement-jump",
+    "href": "index.html#featured-result-countermovement-jump",
+    "title": "Home",
+    "section": "Featured result: countermovement jump",
+    "text": "Featured result: countermovement jump\nEach point shows the group mean of each athlete’s average across three jump trials. PHV groups and control/PJT groups are shown separately.\n\n\n\nMean countermovement jump height before and after the study\n\nFour lines compare mean jump height before and after training for pre-PHV and post-PHV participants in control and plyometric training groups.         40 30 20 10                       Before After  Mean jump height (cm)   Pre-PHV control  Pre-PHV PJT  Post-PHV control  Post-PHV PJT \n\n\nMean countermovement jump (CMJ) height, in centimeters. Lines connect group averages before and after the 12-week study intervention. PJT = plyometric jump training; PHV = peak height velocity. See Results for the group values and interpretation.\n\n\n\nView Results Explore the data"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "What if the key to running faster and jumping higher was hidden in just a few months of explosive training?\nOver six months, this project will explore how to organize plyometric workouts for athletes and use published research to guide a progressive training plan."
+    "text": "Name: Marley John\nEmail: marley.p.john@gmail.com\nGitHub: marleypjohn-beep\nFinal project repository: Plyometric-project\nNew College of Florida: ncf.edu\n\nBaseball has been part of my life for as long as I can remember. As I got older, I became interested in strength training because I saw how it could help me perform better on the field. That curiosity led me to explore different ways to improve my athletic performance, including plyometric training.\nI have practiced plyometrics for several years, and I feel it has helped me become a better player. I chose this project because I want to share what I learn about the principles behind this style of training and the potential benefits it can offer athletes."
   },
   {
-    "objectID": "index.html#about-me",
-    "href": "index.html#about-me",
+    "objectID": "about.html#about-me",
+    "href": "about.html#about-me",
     "title": "About",
-    "section": "About Me",
-    "text": "About Me\n\nName: Marley John\nEmail: marley.p.john@gmail.com\nGitHub: marleypjohn-beep\nFinal project repository: Plyometric-project\nNew College of Florida: ncf.edu\n\nBaseball has been part of my life for as long as I can remember. As I got older, I became interested in strength training because I saw how it could help me perform better on the field. That curiosity led me to explore different ways to improve my athletic performance, including plyometric training.\nI have practiced plyometrics for several years, and I feel it has helped me become a better player. I chose this project because I want to share what I learn about the principles behind this style of training and the potential benefits it can offer athletes."
+    "section": "",
+    "text": "Name: Marley John\nEmail: marley.p.john@gmail.com\nGitHub: marleypjohn-beep\nFinal project repository: Plyometric-project\nNew College of Florida: ncf.edu\n\nBaseball has been part of my life for as long as I can remember. As I got older, I became interested in strength training because I saw how it could help me perform better on the field. That curiosity led me to explore different ways to improve my athletic performance, including plyometric training.\nI have practiced plyometrics for several years, and I feel it has helped me become a better player. I chose this project because I want to share what I learn about the principles behind this style of training and the potential benefits it can offer athletes."
   },
   {
-    "objectID": "index.html#data-sources",
-    "href": "index.html#data-sources",
-    "title": "About",
-    "section": "Data Sources",
-    "text": "Data Sources\nThis project will use published research and coaching resources to inform a six-month plyometric training plan for athletes. The Coach Athletics article discusses four studies relevant to track-and-field coaches, and this research article on PubMed Central provides additional scientific background on plyometric training. These are background sources for the project, rather than a workout dataset."
+    "objectID": "results.html",
+    "href": "results.html",
+    "title": "Results",
+    "section": "",
+    "text": "The average jump height increased from before to after the study intervention in all four groups:\n\n\n\n\n\n\n\n\n\n\n\nMaturity group\nStudy group\nParticipants\nBefore (cm)\nAfter (cm)\nChange (cm)\n\n\n\n\nPre-PHV\nControl\n7\n17.26\n17.96\n+0.70\n\n\nPre-PHV\nPlyometric training\n10\n21.58\n22.52\n+0.94\n\n\nPost-PHV\nControl\n10\n31.23\n31.96\n+0.73\n\n\nPost-PHV\nPlyometric training\n10\n31.75\n32.85\n+1.10\n\n\n\nThese are descriptive group averages, not proof that training caused the changes. The study reported no statistically significant time-by-intervention-by-maturity interaction for its outcomes. Read the study for the full methods and statistical results."
+  },
+  {
+    "objectID": "results.html#countermovement-jump-height",
+    "href": "results.html#countermovement-jump-height",
+    "title": "Results",
+    "section": "",
+    "text": "The average jump height increased from before to after the study intervention in all four groups:\n\n\n\n\n\n\n\n\n\n\n\nMaturity group\nStudy group\nParticipants\nBefore (cm)\nAfter (cm)\nChange (cm)\n\n\n\n\nPre-PHV\nControl\n7\n17.26\n17.96\n+0.70\n\n\nPre-PHV\nPlyometric training\n10\n21.58\n22.52\n+0.94\n\n\nPost-PHV\nControl\n10\n31.23\n31.96\n+0.73\n\n\nPost-PHV\nPlyometric training\n10\n31.75\n32.85\n+1.10\n\n\n\nThese are descriptive group averages, not proof that training caused the changes. The study reported no statistically significant time-by-intervention-by-maturity interaction for its outcomes. Read the study for the full methods and statistical results."
   }
 ]
