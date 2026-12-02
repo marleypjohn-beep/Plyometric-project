@@ -194,11 +194,11 @@ body:has(.home-hero) .quarto-title-block {
   position: relative;
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(280px, 0.95fr);
-  gap: clamp(1rem, 4vw, 3rem);
+  gap: clamp(1rem, 3vw, 2rem);
   align-items: center;
-  min-height: 24rem;
-  margin: 0 0 1.5rem;
-  padding: clamp(1.5rem, 4vw, 3.25rem);
+  min-height: 20rem;
+  margin: 0 0 1rem;
+  padding: clamp(1.25rem, 3vw, 2.4rem);
   overflow: hidden;
   background:
     radial-gradient(ellipse at 83% 45%, rgb(143 208 255 / 12%), transparent 38%),
@@ -234,9 +234,9 @@ body:has(.home-hero) .quarto-title-block {
 }
 
 .hero-copy h1 {
-  max-width: 12ch;
-  margin: 0 0 1rem;
-  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  max-width: 16ch;
+  margin: 0 0 0.75rem;
+  font-size: clamp(2rem, 4.2vw, 3.8rem);
   letter-spacing: -0.055em;
 }
 
@@ -335,7 +335,7 @@ body:has(.home-hero) .quarto-title-block {
 }
 
 .featured-chart {
-  margin: 1.5rem 0;
+  margin: 1rem 0;
 }
 
 .chart-heading {
@@ -357,6 +357,18 @@ body:has(.home-hero) .quarto-title-block {
   font-size: 0.9rem;
 }
 
+.chart-takeaway {
+  margin: 0.75rem 0;
+  padding: 0.75rem 1rem;
+  background: rgb(19 35 55 / 78%);
+  border-left: 3px solid var(--lime);
+  border-radius: 0 0.7rem 0.7rem 0;
+}
+
+.chart-takeaway strong {
+  color: var(--lime);
+}
+
 .featured-chart svg,
 .findings-chart svg {
   display: block;
@@ -364,17 +376,12 @@ body:has(.home-hero) .quarto-title-block {
   height: auto;
 }
 
-.featured-chart,
-.findings-chart {
+.featured-chart {
   overflow-x: auto;
 }
 
 .featured-chart svg {
   min-width: 600px;
-}
-
-.findings-chart svg {
-  min-width: 900px;
 }
 
 .featured-chart figcaption,
@@ -451,6 +458,34 @@ figure:not(.hero-visual) {
   min-width: 720px;
   max-width: none;
   height: auto;
+}
+
+figure.findings-chart {
+  overflow-x: hidden;
+}
+
+figure.findings-chart svg {
+  min-width: 0;
+}
+
+.findings-chart svg g[font-size="10"] {
+  font-size: 12px;
+}
+
+.findings-chart svg g[font-size="13"],
+.findings-chart svg text[font-size="13"] {
+  font-size: 15px;
+}
+
+.findings-chart svg g[stroke="#8fd0ff"] rect,
+.findings-chart svg g[stroke="#c7f356"] rect {
+  width: 10px;
+  height: 10px;
+}
+
+.findings-chart svg g[stroke="#8fd0ff"] circle,
+.findings-chart svg g[stroke="#c7f356"] circle {
+  r: 5px;
 }
 
 .profile-layout {
@@ -720,7 +755,7 @@ figure:not(.hero-visual) {
   }
 }
 
-@media (min-width: 992px) and (max-width: 1399.98px) {
+@media (min-width: 992px) and (max-width: 1199.98px) {
   .navbar.navbar-expand-lg .navbar-toggler {
     display: block !important;
   }
@@ -739,6 +774,14 @@ figure:not(.hero-visual) {
   }
 }
 
+@media (min-width: 1200px) {
+  #quarto-header .navbar .nav-link {
+    padding-right: 0.48rem;
+    padding-left: 0.48rem;
+    font-size: 0.8rem;
+  }
+}
+
 @media (max-width: 760px) {
   #quarto-content main.content {
     width: min(100% - 1.25rem, 1240px);
@@ -753,6 +796,11 @@ figure:not(.hero-visual) {
   .home-hero {
     gap: 0.5rem;
     padding: 1.35rem;
+  }
+
+  .hero-copy h1 {
+    max-width: none;
+    font-size: clamp(2rem, 8vw, 2.8rem);
   }
 
   .hero-visual {

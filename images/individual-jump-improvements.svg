@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 390" role="img" aria-labelledby="title desc">
 <title id="title">Distribution of individual jump improvements</title>
-<desc id="desc">Individual after-minus-before changes in countermovement jump height and broad jump distance, separated by maturity and training group. Dots are participants and diamonds are group mean changes. A vertical zero line marks no change.</desc>
+<desc id="desc">Individual after-minus-before changes in countermovement jump height and broad jump distance, separated by maturity and training group. Light-blue dots are control participants, lime dots are plyometric jump training participants, and white diamonds are group mean changes. A vertical zero line marks no change.</desc>
 <rect width="100%" height="100%" fill="#0e1b2b"/>
 <text x="18.0" y="24.0" font-family="Arial, sans-serif" font-size="19" text-anchor="start" fill="#edf3fa" font-weight="bold" >Individual improvement (after - before)</text>
 <text x="285.0" y="52.0" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#edf3fa" font-weight="bold" >CMJ height change (cm)</text>
