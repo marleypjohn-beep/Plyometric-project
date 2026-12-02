@@ -7,23 +7,25 @@ project:
 website:
   title: "Plyometric Project"
   navbar:
+    pinned: true
     left:
       - href: index.qmd
-        text: Home
+        text: '<i class="bi bi-house-door-fill nav-icon" aria-hidden="true"></i> Home'
       - href: about.qmd
-        text: About
-      - href: results.qmd
-        text: Results
+        text: '<i class="bi bi-person-circle nav-icon" aria-hidden="true"></i> About Me'
       - href: training-methods.qmd
-        text: Training & Methods
+        text: '<i class="bi bi-stopwatch nav-icon" aria-hidden="true"></i> Training &amp; Methods'
       - href: jump-performance.qmd
-        text: Jump Performance
+        text: '<i class="bi bi-arrow-up-right-circle nav-icon" aria-hidden="true"></i> Jump Performance'
       - href: speed-agility.qmd
-        text: Speed & Agility
+        text: '<i class="bi bi-speedometer2 nav-icon" aria-hidden="true"></i> Speed &amp; Agility'
       - href: explore.qmd
-        text: Explore
+        text: '<i class="bi bi-sliders nav-icon" aria-hidden="true"></i> Explore'
+      - href: findings.qmd
+        text: '<i class="bi bi-journal-text nav-icon" aria-hidden="true"></i> Findings &amp; Sources'
 
 format:
   html:
-    theme: cosmo
+    theme: darkly
+    css: styles.css
     toc: false

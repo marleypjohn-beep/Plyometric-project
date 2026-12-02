@@ -37,34 +37,6 @@ For the CMJ, players kept their hands on their hips and performed three maximal 
 
 ## Reported study timeline
 
-<style>
-.timeline {
-  border-left: 3px solid #236a8d;
-  list-style: none;
-  margin: 1.5rem 0 1.5rem 0.75rem;
-  padding: 0 0 0 1.5rem;
-}
-.timeline li {
-  margin: 0 0 1.5rem;
-  position: relative;
-}
-.timeline li::before {
-  background: #236a8d;
-  border: 3px solid white;
-  border-radius: 50%;
-  content: "";
-  height: 0.8rem;
-  left: -2rem;
-  position: absolute;
-  top: 0.25rem;
-  width: 0.8rem;
-}
-.timeline h3 {
-  font-size: 1.1rem;
-  margin: 0;
-}
-</style>
-
 <ol class="timeline">
   <li>
     <h3>Familiarization</h3>

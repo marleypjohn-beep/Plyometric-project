@@ -20,8 +20,8 @@
     "change"
   ];
   const groupColors = {
-    Control: "#596575",
-    PJT: "#236a8d"
+    Control: "#8fd0ff",
+    PJT: "#c7f356"
   };
   const records = [];
 
@@ -110,11 +110,13 @@
         { id: "chart-description" },
         "Each thin line connects a participant's before and after values. Group mean lines are shown when all athletes are selected."
       ),
-      svgElement("rect", { x: 0, y: 0, width: 900, height: 500, fill: "white" })
+      svgElement("rect", { x: 0, y: 0, width: 900, height: 500, fill: "#0e1b2b" })
     );
 
     if (!filteredRecords.length) {
-      chart.appendChild(svgElement("text", { x: 450, y: 240, "text-anchor": "middle" }, "No paired records match these filters."));
+      chart.appendChild(svgElement("text", {
+        x: 450, y: 240, "text-anchor": "middle", fill: "#edf3fa"
+      }, "No paired records match these filters."));
       chartStatus.textContent = "No paired records match these filters.";
       return;
     }
@@ -132,32 +134,32 @@
     const yPosition = value => plot.bottom - ((value - min) / (max - min)) * (plot.bottom - plot.top);
 
     chart.appendChild(svgElement("text", {
-      x: 450, y: 32, "text-anchor": "middle", "font-size": 18, "font-weight": "bold"
+      x: 450, y: 32, "text-anchor": "middle", "font-size": 18, "font-weight": "bold", fill: "#edf3fa"
     }, `${selectedTest} (${unit})`));
 
     for (let tick = 0; tick <= 4; tick += 1) {
       const value = min + ((max - min) * tick) / 4;
       const y = yPosition(value);
       chart.appendChild(svgElement("line", {
-        x1: plot.left, y1: y, x2: plot.right, y2: y, stroke: "#d9dee5"
+        x1: plot.left, y1: y, x2: plot.right, y2: y, stroke: "#26384d"
       }));
       chart.appendChild(svgElement("text", {
-        x: plot.left - 10, y: y + 4, "text-anchor": "end", "font-size": 12, fill: "#596575"
+        x: plot.left - 10, y: y + 4, "text-anchor": "end", "font-size": 12, fill: "#b4c1d0"
       }, value.toFixed(unit === "kN/m" ? 3 : 2)));
     }
 
     chart.append(
-      svgElement("line", { x1: plot.left, y1: plot.top, x2: plot.left, y2: plot.bottom, stroke: "#596575" }),
-      svgElement("line", { x1: plot.left, y1: plot.bottom, x2: plot.right, y2: plot.bottom, stroke: "#596575" }),
+      svgElement("line", { x1: plot.left, y1: plot.top, x2: plot.left, y2: plot.bottom, stroke: "#8fa0b3" }),
+      svgElement("line", { x1: plot.left, y1: plot.bottom, x2: plot.right, y2: plot.bottom, stroke: "#8fa0b3" }),
       svgElement("text", {
-        x: 25, y: 230, "text-anchor": "middle", "font-size": 13, fill: "#303944",
+        x: 25, y: 230, "text-anchor": "middle", "font-size": 13, fill: "#edf3fa",
         transform: "rotate(-90 25 230)"
       }, `${selectedTest} (${unit})`),
       svgElement("text", {
-        x: xBefore, y: plot.bottom + 27, "text-anchor": "middle", "font-size": 14
+        x: xBefore, y: plot.bottom + 27, "text-anchor": "middle", "font-size": 14, fill: "#edf3fa"
       }, "Before"),
       svgElement("text", {
-        x: xAfter, y: plot.bottom + 27, "text-anchor": "middle", "font-size": 14
+        x: xAfter, y: plot.bottom + 27, "text-anchor": "middle", "font-size": 14, fill: "#edf3fa"
       }, "After")
     );
 
@@ -165,7 +167,8 @@
       const color = groupColors[record.training_group];
       const line = svgElement("line", {
         x1: xBefore, y1: yPosition(record.before), x2: xAfter, y2: yPosition(record.after),
-        stroke: color, "stroke-opacity": 0.35, "stroke-width": 1.5
+        stroke: color, "stroke-opacity": 0.5, "stroke-width": 1.5,
+        "stroke-dasharray": record.maturity === "Pre-PHV" ? "5 4" : "none"
       });
       const series = svgElement("g", {
         tabindex: 0,
@@ -217,8 +220,8 @@
         meanGroup.append(
           svgElement("title", {}, `${maturity} ${trainingGroup} mean · Before ${formatValue(before, unit)} · After ${formatValue(after, unit)}`),
           meanLine,
-          svgElement("circle", { cx: xBefore, cy: yPosition(before), r: 5, fill: "white", stroke: color, "stroke-width": 2.5 }),
-          svgElement("circle", { cx: xAfter, cy: yPosition(after), r: 5, fill: "white", stroke: color, "stroke-width": 2.5 })
+          svgElement("circle", { cx: xBefore, cy: yPosition(before), r: 5, fill: "#0e1b2b", stroke: color, "stroke-width": 2.5 }),
+          svgElement("circle", { cx: xAfter, cy: yPosition(after), r: 5, fill: "#0e1b2b", stroke: color, "stroke-width": 2.5 })
         );
         meanGroup.addEventListener("pointerenter", () => {
           hoverDetails.textContent = `${maturity} ${trainingGroup} group mean: before ${formatValue(before, unit)}, after ${formatValue(after, unit)}.`;

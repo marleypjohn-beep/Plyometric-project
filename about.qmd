@@ -1,8 +1,22 @@
 ---
-title: About
+title: About Me
 ---
 
-## About Me
+::: {.profile-layout}
+<div class="profile-visual">
+  <svg viewBox="0 0 260 250" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="130" cy="82" r="52" fill="#c7f356" opacity=".12"/>
+    <circle cx="130" cy="78" r="30" fill="#c7f356"/>
+    <path d="M75 216c4-48 24-76 55-76s51 28 55 76" fill="#8fd0ff" opacity=".9"/>
+    <path d="M93 177l-26 20m100-20 26 20" fill="none" stroke="#edf3fa" stroke-width="13" stroke-linecap="round"/>
+    <path d="M94 221h72" stroke="#c7f356" stroke-width="6" stroke-linecap="round"/>
+  </svg>
+  <h2>Marley John</h2>
+  <p>Student researcher · Athlete</p>
+</div>
+
+::: {.profile-copy}
+## My Story
 
 - **Name:** Marley John
 - **Email:** [marley.p.john@gmail.com](mailto:marley.p.john@gmail.com)
@@ -13,3 +27,5 @@ title: About
 Baseball has been part of my life for as long as I can remember. As I got older, I became interested in strength training because I saw how it could help me perform better on the field. That curiosity led me to explore different ways to improve my athletic performance, including plyometric training.
 
 I have practiced plyometrics for several years, and I feel it has helped me become a better player. I chose this project because I want to share what I learn about the principles behind this style of training and the potential benefits it can offer athletes.
+:::
+:::

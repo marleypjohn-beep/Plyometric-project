@@ -2,73 +2,122 @@
 title: Home
 ---
 
-What if the key to running faster and jumping higher was hidden in just a few months of explosive training?
-
-This project investigates how plyometric jump training relates to jump performance in youth soccer players, and whether results differ by biological maturity. Published research will help guide a progressive six-month training plan.
-
-**Research question:** How does 12 weeks of plyometric jump training affect countermovement jump height in youth male soccer players, and does the change differ before and after peak height velocity (PHV)?
-
-## Featured result: countermovement jump
-
-Each point shows the group mean of each athlete's average across three jump trials. PHV groups and control/PJT groups are shown separately.
-
-<figure>
-<svg viewBox="0 0 640 390" role="img" aria-labelledby="cmj-title cmj-desc" xmlns="http://www.w3.org/2000/svg">
-  <title id="cmj-title">Mean countermovement jump height before and after the study</title>
-  <desc id="cmj-desc">Four lines compare mean jump height before and after training for pre-PHV and post-PHV participants in control and plyometric training groups.</desc>
-  <rect x="0" y="0" width="640" height="390" fill="white"/>
-  <g stroke="#d9dee5" stroke-width="1">
-    <line x1="86" y1="80" x2="422" y2="80"/>
-    <line x1="86" y1="163.3" x2="422" y2="163.3"/>
-    <line x1="86" y1="246.7" x2="422" y2="246.7"/>
-    <line x1="86" y1="330" x2="422" y2="330"/>
-  </g>
-  <g fill="#4a5562" font-family="sans-serif" font-size="13" text-anchor="end">
-    <text x="76" y="85">40</text>
-    <text x="76" y="168">30</text>
-    <text x="76" y="251">20</text>
-    <text x="76" y="335">10</text>
-  </g>
-  <g stroke="#56616f" stroke-width="2.5" fill="none">
-    <line x1="140" y1="270.8" x2="370" y2="265"/>
-  </g>
-  <g stroke="#236a8d" stroke-width="2.5" fill="none" stroke-dasharray="7 5">
-    <line x1="140" y1="233.5" x2="370" y2="225.7"/>
-  </g>
-  <g stroke="#56616f" stroke-width="2.5" fill="none">
-    <line x1="140" y1="153.1" x2="370" y2="147"/>
-  </g>
-  <g stroke="#236a8d" stroke-width="2.5" fill="none">
-    <line x1="140" y1="148.8" x2="370" y2="139.6"/>
-  </g>
-  <g fill="#56616f">
-    <circle cx="140" cy="270.8" r="5"/><circle cx="370" cy="265" r="5"/>
-    <circle cx="140" cy="153.1" r="5"/><circle cx="370" cy="147" r="5"/>
-  </g>
-  <g fill="#236a8d">
-    <circle cx="140" cy="233.5" r="5"/><circle cx="370" cy="225.7" r="5"/>
-    <circle cx="140" cy="148.8" r="5"/><circle cx="370" cy="139.6" r="5"/>
-  </g>
-  <g fill="#303944" font-family="sans-serif" font-size="14" text-anchor="middle">
-    <text x="140" y="353">Before</text>
-    <text x="370" y="353">After</text>
-  </g>
-  <text x="20" y="205" fill="#303944" font-family="sans-serif" font-size="13" text-anchor="middle" transform="rotate(-90 20 205)">Mean jump height (cm)</text>
-  <g font-family="sans-serif" font-size="13" fill="#303944">
-    <line x1="447" y1="105" x2="475" y2="105" stroke="#56616f" stroke-width="2.5"/>
-    <text x="484" y="110">Pre-PHV control</text>
-    <line x1="447" y1="133" x2="475" y2="133" stroke="#236a8d" stroke-width="2.5" stroke-dasharray="7 5"/>
-    <text x="484" y="138">Pre-PHV PJT</text>
-    <line x1="447" y1="161" x2="475" y2="161" stroke="#56616f" stroke-width="2.5"/>
-    <text x="484" y="166">Post-PHV control</text>
-    <line x1="447" y1="189" x2="475" y2="189" stroke="#236a8d" stroke-width="2.5"/>
-    <text x="484" y="194">Post-PHV PJT</text>
-  </g>
+<section class="home-hero" aria-labelledby="home-headline">
+<div class="hero-copy">
+<p class="eyebrow">Plyometric Performance Project</p>
+<h1 id="home-headline">Small Movements.<br><span>Explosive Results.</span></h1>
+<p class="hero-intro">What if the key to running faster and jumping higher was hidden in just a few months of explosive training?</p>
+<p class="hero-intro">This project investigates how plyometric jump training relates to jump performance in youth athletes, and whether results differ by biological maturity. Published research will help guide a progressive six-month training plan.</p>
+<div class="hero-actions">
+<a class="action-button action-primary" href="explore.qmd">Explore the Data</a>
+<a class="action-button action-secondary" href="jump-performance.qmd">View Jump Performance</a>
+</div>
+<div class="research-question">
+<strong>Research question</strong>
+How does 12 weeks of plyometric jump training affect countermovement jump height in youth male soccer players, and does the change differ before and after peak height velocity (PHV)?
+</div>
+</div>
+<div class="hero-visual" aria-hidden="true">
+<svg viewBox="0 0 520 340" role="presentation" xmlns="http://www.w3.org/2000/svg">
+<g fill="none" stroke="#8fd0ff" stroke-opacity=".13" stroke-width="2">
+<path d="M22 284C116 258 145 206 205 180S338 154 498 52"/>
+<path d="M17 306C114 278 151 226 210 200S349 177 507 76"/>
+<path d="M12 328C110 298 158 248 216 222S361 200 516 100"/>
+<path d="M75 310C122 234 165 178 219 152S351 118 440 48"/>
+</g>
+<path d="M50 272C128 265 141 167 215 147S339 226 449 63" fill="none" stroke="#c7f356" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 10"/>
+<g fill="#c7f356">
+<circle cx="92" cy="251" r="5"/>
+<circle cx="215" cy="147" r="5"/>
+<circle cx="449" cy="63" r="5"/>
+</g>
+<g fill="none" stroke="#edf3fa" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="260" cy="86" r="16" fill="#c7f356" stroke="none"/>
+<path d="M255 108L231 166L274 190" stroke-width="14"/>
+<path d="M244 127L203 105L176 110" stroke-width="11"/>
+<path d="M246 127L285 114L310 91" stroke-width="11"/>
+<path d="M229 166L193 207L163 236" stroke-width="12"/>
+<path d="M267 184L314 171L353 183" stroke-width="12"/>
+<path d="M156 237L140 240M353 183L374 177" stroke="#c7f356" stroke-width="9"/>
+</g>
+<g fill="#b4c1d0" font-family="sans-serif" font-size="10" letter-spacing="1.5">
+<text x="66" y="270">TAKE-OFF</text>
+<text x="188" y="132">FLIGHT</text>
+<text x="422" y="48">LANDING</text>
+</g>
+<g stroke="#c7f356" stroke-width="1.5" opacity=".8">
+<path d="M465 80h20M475 70v20"/>
+<path d="M204 160h20M214 150v20"/>
+</g>
 </svg>
-<figcaption>Mean countermovement jump (CMJ) height, in centimeters. Lines connect group averages before and after the 12-week study intervention. PJT = plyometric jump training; PHV = peak height velocity. See <a href="results.qmd">Results</a> for the group values and interpretation.</figcaption>
+</div>
+</section>
+
+<figure class="dashboard-card featured-chart">
+<div class="chart-heading">
+<h2>Featured result: countermovement jump</h2>
+<p>Group mean before and after the 12-week study</p>
+</div>
+<svg viewBox="0 0 640 390" role="img" aria-labelledby="cmj-title cmj-desc" xmlns="http://www.w3.org/2000/svg">
+<title id="cmj-title">Mean countermovement jump height before and after the study</title>
+<desc id="cmj-desc">Four lines compare mean jump height before and after for pre-PHV and post-PHV participants in control and plyometric training groups. Lime identifies plyometric training, light blue identifies control, dashed lines identify pre-PHV, and solid lines identify post-PHV.</desc>
+<rect x="0" y="0" width="640" height="390" rx="14" fill="#0e1b2b"/>
+<g stroke="#26384d" stroke-width="1">
+<line x1="86" y1="80" x2="422" y2="80"/>
+<line x1="86" y1="163.3" x2="422" y2="163.3"/>
+<line x1="86" y1="246.7" x2="422" y2="246.7"/>
+<line x1="86" y1="330" x2="422" y2="330"/>
+</g>
+<g fill="#b4c1d0" font-family="sans-serif" font-size="13" text-anchor="end">
+<text x="76" y="85">40</text>
+<text x="76" y="168">30</text>
+<text x="76" y="251">20</text>
+<text x="76" y="335">10</text>
+</g>
+<g fill="none" stroke-width="2.5">
+<line x1="140" y1="270.8" x2="370" y2="265" stroke="#8fd0ff" stroke-dasharray="7 5"/>
+<line x1="140" y1="233.5" x2="370" y2="225.7" stroke="#c7f356" stroke-dasharray="7 5"/>
+<line x1="140" y1="153.1" x2="370" y2="147" stroke="#8fd0ff"/>
+<line x1="140" y1="148.8" x2="370" y2="139.6" stroke="#c7f356"/>
+</g>
+<g fill="#8fd0ff">
+<circle cx="140" cy="270.8" r="5"/><circle cx="370" cy="265" r="5"/>
+<circle cx="140" cy="153.1" r="5"/><circle cx="370" cy="147" r="5"/>
+</g>
+<g fill="#c7f356">
+<circle cx="140" cy="233.5" r="5"/><circle cx="370" cy="225.7" r="5"/>
+<circle cx="140" cy="148.8" r="5"/><circle cx="370" cy="139.6" r="5"/>
+</g>
+<g fill="#edf3fa" font-family="sans-serif" font-size="14" text-anchor="middle">
+<text x="140" y="353">Before</text>
+<text x="370" y="353">After</text>
+</g>
+<text x="20" y="205" fill="#edf3fa" font-family="sans-serif" font-size="13" text-anchor="middle" transform="rotate(-90 20 205)">Mean jump height (cm)</text>
+<g font-family="sans-serif" font-size="12" fill="#edf3fa">
+<line x1="447" y1="105" x2="475" y2="105" stroke="#8fd0ff" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="484" y="110">Pre-PHV control</text>
+<line x1="447" y1="133" x2="475" y2="133" stroke="#c7f356" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="484" y="138">Pre-PHV PJT</text>
+<line x1="447" y1="161" x2="475" y2="161" stroke="#8fd0ff" stroke-width="2.5"/>
+<text x="484" y="166">Post-PHV control</text>
+<line x1="447" y1="189" x2="475" y2="189" stroke="#c7f356" stroke-width="2.5"/>
+<text x="484" y="194">Post-PHV PJT</text>
+</g>
+</svg>
+<figcaption>Mean countermovement jump (CMJ) height, in centimeters. Lines connect group averages before and after the study intervention. PJT = plyometric jump training; PHV = peak height velocity. For full group values and interpretation, see <a href="results.qmd">Results</a>.</figcaption>
 </figure>
 
-<div class="grid">
-  <a class="btn btn-primary" href="results.qmd">View Results</a>
-  <a class="btn btn-outline-primary" href="explore.qmd">Explore the data</a>
+<div class="feature-links" aria-label="Project highlights">
+<a class="feature-link" href="speed-agility.qmd">
+<i class="bi bi-stopwatch" aria-hidden="true"></i>
+<span><strong>Speed & agility</strong><small>Sprint and change-of-direction tests</small></span>
+</a>
+<a class="feature-link" href="jump-performance.qmd">
+<i class="bi bi-arrow-up-right-circle" aria-hidden="true"></i>
+<span><strong>Jump performance</strong><small>Vertical and horizontal jump tests</small></span>
+</a>
+<a class="feature-link" href="training-methods.qmd">
+<i class="bi bi-signpost-split" aria-hidden="true"></i>
+<span><strong>Training & methods</strong><small>Study design and training timeline</small></span>
+</a>
 </div>

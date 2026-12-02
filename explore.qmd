@@ -12,86 +12,26 @@ For each participant and test, I averaged the available attempts before and afte
 
 Use the dropdowns to filter the graph and table by test, training group, and participant. Hover over or keyboard-focus a participant's line or point to see their before, after, and change values.
 
-<style>
-.explore-filters {
-  display: grid;
-  gap: 1rem;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  margin: 1rem 0;
-}
-.explore-filters label,
-.table-search label {
-  display: block;
-  font-weight: 600;
-}
-.explore-filters select,
-.table-search input {
-  display: block;
-  margin-top: 0.3rem;
-  max-width: 100%;
-  padding: 0.4rem;
-  width: 100%;
-}
-#performance-chart {
-  background: #fff;
-  border: 1px solid #d9dee5;
-  border-radius: 0.25rem;
-  display: block;
-  margin: 1rem 0;
-  max-width: 100%;
-  width: 100%;
-}
-.explore-legend {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.7rem 1.4rem;
-  margin: 0.5rem 0;
-}
-.legend-key::before {
-  content: "";
-  display: inline-block;
-  margin-right: 0.4rem;
-  vertical-align: middle;
-  width: 1.5rem;
-}
-.legend-control::before {
-  border-top: 3px solid #596575;
-}
-.legend-pjt::before {
-  border-top: 3px solid #236a8d;
-}
-.legend-pre::before {
-  border-top: 3px dashed #303944;
-}
-.legend-post::before {
-  border-top: 3px solid #303944;
-}
-#hover-details,
-#chart-status,
-#table-status {
-  min-height: 1.5rem;
-}
-.table-search {
-  margin: 1rem 0;
-  max-width: 32rem;
-}
-</style>
+:::: {.explore-filters}
+::: {.filter-field}
+<label for="test-filter">Performance test</label>
+<select id="test-filter"><option value="">Loading tests...</option></select>
+:::
 
-<div class="explore-filters">
-  <label for="test-filter">Performance test
-    <select id="test-filter"><option value="">Loading tests...</option></select>
-  </label>
-  <label for="group-filter">Training group
-    <select id="group-filter">
-      <option value="all">All groups</option>
-      <option value="Control">Control</option>
-      <option value="PJT">Plyometric training (PJT)</option>
-    </select>
-  </label>
-  <label for="athlete-filter">Athlete (generated row label)
-    <select id="athlete-filter"><option value="all">All athletes</option></select>
-  </label>
-</div>
+::: {.filter-field}
+<label for="group-filter">Training group</label>
+<select id="group-filter">
+<option value="all">All groups</option>
+<option value="Control">Control</option>
+<option value="PJT">Plyometric training (PJT)</option>
+</select>
+:::
+
+::: {.filter-field}
+<label for="athlete-filter">Athlete (generated row label)</label>
+<select id="athlete-filter"><option value="all">All athletes</option></select>
+:::
+::::
 
 <div class="explore-legend" aria-label="Graph legend">
   <span class="legend-key legend-control">Control</span>
@@ -100,10 +40,12 @@ Use the dropdowns to filter the graph and table by test, training group, and par
   <span class="legend-key legend-post">Post-PHV group mean</span>
 </div>
 
+<div class="chart-scroll" role="region" aria-label="Interactive performance chart" tabindex="0">
 <svg id="performance-chart" viewBox="0 0 900 500" role="img" aria-labelledby="chart-title chart-description">
-  <title id="chart-title">Interactive performance graph</title>
-  <desc id="chart-description">Loading the paired participant data.</desc>
+<title id="chart-title">Interactive performance graph</title>
+<desc id="chart-description">Loading the paired participant data.</desc>
 </svg>
+</div>
 <p id="hover-details" aria-live="polite">Load the data to explore individual results.</p>
 <p id="chart-status" role="status">Loading the paired performance data...</p>
 
