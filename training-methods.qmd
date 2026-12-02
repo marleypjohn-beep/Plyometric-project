@@ -12,7 +12,7 @@ This project analyzes published research data; I did not recruit participants or
 
 ## The study's training program
 
-Within each maturity group (pre- or post-peak height velocity, PHV), participants were randomly assigned to plyometric jump training (PJT) or control. The PJT group completed the added jump program; the control group continued regular soccer training without it.
+Within each maturity group (pre- or post-peak height velocity, PHV—the period of fastest growth in height during adolescence), participants were randomly assigned to plyometric jump training (PJT) or control. The PJT group completed the added jump program; the control group continued regular soccer training without it.
 
 The PJT program lasted 12 weeks, with two sessions per week during the competitive season. Sessions followed a dynamic warm-up, lasted about 20 minutes, were led by one professional coach, and were held outdoors on natural grass. Sessions were separated by at least 48 hours.
 

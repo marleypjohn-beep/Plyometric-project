@@ -4,16 +4,18 @@ title: Findings & Sources
 
 ## Answer to the research question
 
-In this 12-week study, average countermovement jump (CMJ) height increased in both plyometric jump training (PJT) groups and both control groups. The increases were 4.35% for pre-PHV PJT, 3.48% for post-PHV PJT, 4.04% for pre-PHV control, and 2.35% for post-PHV control. The PJT groups did not show a clearly consistent advantage across tests or maturity groups, and the study reported no statistically significant time-by-intervention-by-maturity interaction. These descriptive results do not establish that PJT caused the changes.
+In this 12-week study, mean CMJ height increased in all four groups, but no group's before-and-after CMJ change was statistically significant in the paper's post-hoc tests (all p ≥ .12). The paper found no time-by-intervention-by-maturity interaction (all p ≥ .21), meaning it did not detect that training-related changes differed by maturity; this does not establish that there was no overall training effect. It did report significant time-by-intervention effects for 20-m sprint (p = .041) and relative leg stiffness (p < .001). These results apply to the study's small sample of youth male soccer players.
 
 ## Percentage improvement across performance tests
 
 The graph compares the percentage change in each group's mean before-and-after values. For jump-distance and jump-height tests, where higher is better, improvement is calculated as `(after - before) / before × 100`; for sprint time, L-run time, and drop-jump contact time, where lower is better, it is `(before - after) / before × 100`. Relative leg stiffness is shown as percentage change but is not classified as better or worse. For the other tests, a negative percentage indicates a change in the worse direction. Groups are separated by maturity status (pre- or post-PHV) and training (control or PJT).
 
+<p class="chart-takeaway"><strong>Takeaway:</strong> Sprint and relative leg stiffness showed significant time-by-training effects in the paper (p = .041 and p &lt; .001), even though no three-way maturity interaction was significant (all p ≥ .21).</p>
+
 <figure class="dashboard-card findings-chart">
 <svg viewBox="0 0 1050 640" style="display: block; width: 100%; height: auto;" role="img" aria-labelledby="improvement-title improvement-desc" xmlns="http://www.w3.org/2000/svg">
   <title id="improvement-title">Percentage change by performance test and study group</title>
-  <desc id="improvement-desc">A dot plot compares percentage change in group means across nine tests. Blue dots are plyometric jump training and gray dots are control. Squares represent pre-PHV and circles post-PHV. The vertical zero line marks no change. Negative values mean worse performance for tests with a clear better direction; relative leg stiffness is shown as change only. Drop-jump contact time worsened in all four groups, while most other group averages improved.</desc>
+  <desc id="improvement-desc">A dot plot compares percentage change in group means across nine tests. Light-blue dots are control and lime dots are plyometric jump training. Squares represent pre-PHV and circles post-PHV. The vertical zero line marks no change. Negative values mean worse performance for tests with a clear better direction; relative leg stiffness is shown as change only. Drop-jump contact time increased in all four groups.</desc>
   <rect x="0" y="0" width="1050" height="640" fill="#0e1b2b"/>
   <g stroke="#26384d" stroke-width="1">
     <line x1="335" y1="94" x2="335" y2="530"/>
@@ -26,7 +28,7 @@ The graph compares the percentage change in each group's mean before-and-after v
     <line x1="776.9" y1="94" x2="776.9" y2="530"/>
     <line x1="840" y1="94" x2="840" y2="530"/>
   </g>
-  <g fill="#b4c1d0" font-family="sans-serif" font-size="12" text-anchor="middle">
+  <g fill="#b4c1d0" font-family="sans-serif" font-size="14" text-anchor="middle">
     <text x="335" y="550">−25%</text>
     <text x="398.1" y="550">−20%</text>
     <text x="461.3" y="550">−15%</text>
@@ -37,8 +39,8 @@ The graph compares the percentage change in each group's mean before-and-after v
     <text x="776.9" y="550">+10%</text>
     <text x="840" y="550">+15%</text>
   </g>
-  <text x="587" y="579" fill="#edf3fa" font-family="sans-serif" font-size="13" text-anchor="middle">Percentage change in group mean</text>
-  <g fill="#edf3fa" font-family="sans-serif" font-size="13" text-anchor="end">
+  <text x="587" y="579" fill="#edf3fa" font-family="sans-serif" font-size="15" text-anchor="middle">Percentage change in group mean</text>
+  <g fill="#edf3fa" font-family="sans-serif" font-size="15" text-anchor="end">
     <text x="320" y="124">20-m sprint</text>
     <text x="320" y="172">L-run test</text>
     <text x="320" y="220">Broad jump</text>
@@ -50,8 +52,8 @@ The graph compares the percentage change in each group's mean before-and-after v
     <text x="320" y="508">Relative leg stiffness</text>
   </g>
   <g stroke="#8fd0ff" fill="#8fd0ff">
-    <rect x="677.5" y="100" width="8" height="8"/>
-    <circle cx="664.3" cy="125" r="4"/>
+    <rect x="677.5" y="100" width="10" height="10"/>
+    <circle cx="664.3" cy="125" r="5"/>
     <rect x="687.5" y="148" width="8" height="8"/>
     <circle cx="707.2" cy="173" r="4"/>
     <rect x="685.7" y="196" width="8" height="8"/>
@@ -70,8 +72,8 @@ The graph compares the percentage change in each group's mean before-and-after v
     <circle cx="544.9" cy="509" r="4"/>
   </g>
   <g stroke="#c7f356" fill="#c7f356">
-    <rect x="706" y="111" width="8" height="8"/>
-    <circle cx="700.6" cy="136" r="4"/>
+    <rect x="706" y="111" width="10" height="10"/>
+    <circle cx="700.6" cy="136" r="5"/>
     <rect x="714.8" y="159" width="8" height="8"/>
     <circle cx="701.1" cy="184" r="4"/>
     <rect x="745" y="207" width="8" height="8"/>
@@ -89,7 +91,7 @@ The graph compares the percentage change in each group's mean before-and-after v
     <rect x="822.1" y="495" width="8" height="8"/>
     <circle cx="786.2" cy="520" r="4"/>
   </g>
-  <g font-family="sans-serif" font-size="10">
+  <g font-family="sans-serif" font-size="12">
     <g fill="#8fd0ff">
       <text x="687.5" y="107">+2.45</text><text x="670.3" y="128">+1.09</text>
       <text x="697.5" y="155">+3.24</text><text x="713.2" y="176">+4.48</text>
@@ -113,7 +115,7 @@ The graph compares the percentage change in each group's mean before-and-after v
       <text x="832.1" y="502">+13.90</text><text x="792.2" y="523">+10.74</text>
     </g>
   </g>
-  <g font-family="sans-serif" font-size="12" fill="#edf3fa">
+  <g font-family="sans-serif" font-size="14" fill="#edf3fa">
     <rect x="270" y="601" width="9" height="9" fill="#8fd0ff"/>
     <text x="285" y="610">Control</text>
     <rect x="360" y="601" width="9" height="9" fill="#c7f356"/>
@@ -124,7 +126,7 @@ The graph compares the percentage change in each group's mean before-and-after v
     <text x="584" y="610">Post-PHV (circle)</text>
   </g>
 </svg>
-<figcaption>Each point is calculated from a group's before and after means; labels show percentage change. PJT = plyometric jump training; PHV = peak height velocity. Values are descriptive and do not account for uncertainty or participant-level variation. See the <a href="data/explore-performance.csv">paired performance data</a> and <a href="explore.qmd">Explore</a> page for individual records.</figcaption>
+<figcaption>Each point is calculated from a group's before and after means; labels show percentage change. Light blue represents control and lime represents PJT; squares mark pre-PHV and circles post-PHV. PHV is the period of fastest growth in height during adolescence. Values are descriptive and do not account for uncertainty or participant-level variation. See the <a href="data/explore-performance.csv">paired performance data</a> and <a href="explore.qmd">Explore</a> page for individual records.</figcaption>
 </figure>
 
 ## Strongest findings and limitations
@@ -133,7 +135,7 @@ The graph compares the percentage change in each group's mean before-and-after v
 - Drop-jump contact time increased in all four groups, which is a worse result for this test. Relative leg stiffness changed in different directions across groups.
 - Each group included only 7–10 players, and the analysis here summarizes group means. Averages can hide differences between individual players.
 - The data come from one study of male youth soccer players and cover a 12-week intervention. Results may not generalize to other populations or longer-term training.
-- These are before-and-after descriptions, not evidence that the extra PJT caused the changes. The paper reported no significant time-by-intervention-by-maturity interaction.
+- Before-and-after changes alone do not prove causation. The paper's non-significant three-way interaction addresses whether the training effect differed by maturity; it does not rule out an average training effect.
 
 ## Data and research sources
 

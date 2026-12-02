@@ -4,19 +4,23 @@ title: Speed & Agility
 
 This page analyzes **published research data**, not measurements I collected. The source is [the original study](https://doi.org/10.1371/journal.pone.0349011) and its [Zenodo dataset](https://doi.org/10.5281/zenodo.17881834).
 
-**Lower times mean better performance.** For each participant, I averaged the available trials at each time point. Each light line connects one participant's before and after average; the dark line shows the group mean. Panels separate the control and plyometric jump training (PJT) groups by maturity status. PHV means peak height velocity; the PJT group received additional plyometric sessions, while the control group continued usual soccer training.
+**Lower times mean better performance.** For each participant, I averaged the available trials at each time point. Each light line connects one participant's before and after average; the white line shows the group mean. Panels separate the control and plyometric jump training (PJT) groups by maturity status. PHV is the period of fastest growth in height during adolescence; the PJT group received additional plyometric sessions, while the control group continued usual soccer training.
 
 ## 20-meter sprint
 
 Sprint times are measured in seconds.
 
-![Participant-level 20-meter sprint times before and after the study, by maturity and training group.](images/sprint-before-after.svg){fig-alt="Four-panel connected-dot graph of individual 20-meter sprint times in seconds before and after the study. Panels compare control and plyometric training groups within pre- and post-PHV maturity groups. Thin lines are participants and dark lines are group means; lower times are better."}
+<p class="chart-takeaway"><strong>Takeaway:</strong> Sprint times fell in all four group averages, and 32 of 37 participants were faster after the study.</p>
+
+![Participant-level 20-meter sprint times before and after the study, by maturity and training group.](images/sprint-before-after.svg){fig-alt="Four-panel connected-dot graph of individual 20-meter sprint times in seconds before and after the study. Light-blue lines and points show control participants, lime shows plyometric jump training, and thicker white lines show group means. Lower times are better."}
 
 ## Change of direction: L-run
 
 The L-run assesses change-of-direction performance. Times are measured in seconds.
 
-![Participant-level L-run times before and after the study, by maturity and training group.](images/agility-before-after.svg){fig-alt="Four-panel connected-dot graph of individual L-run change-of-direction times in seconds before and after the study. Panels compare control and plyometric training groups within pre- and post-PHV maturity groups. Thin lines are participants and dark lines are group means; lower times are better."}
+<p class="chart-takeaway"><strong>Takeaway:</strong> L-run times fell in all four group averages, and 32 of 37 participants were faster after the study.</p>
+
+![Participant-level L-run times before and after the study, by maturity and training group.](images/agility-before-after.svg){fig-alt="Four-panel connected-dot graph of individual L-run change-of-direction times in seconds before and after the study. Light-blue lines and points show control participants, lime shows plyometric jump training, and thicker white lines show group means. Lower times are better."}
 
 ## Group summaries
 

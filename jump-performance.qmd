@@ -4,23 +4,29 @@ title: Jump Performance
 
 This page analyzes **published research data**, not measurements I collected. The source is [the original study](https://doi.org/10.1371/journal.pone.0349011) and its [Zenodo dataset](https://doi.org/10.5281/zenodo.17881834).
 
-For each participant, I averaged the available trials at each time point. Improvement is calculated as **after minus before**, in centimeters. The graphs include participants with paired measurements and separate the control and plyometric jump training (PJT) groups by maturity status (pre- or post-PHV).
+For each participant, I averaged the available trials at each time point. Improvement is calculated as **after minus before**, in centimeters. The graphs include participants with paired measurements and separate the control and plyometric jump training (PJT) groups by maturity status (pre- or post-PHV). PHV is the period of fastest growth in height during adolescence.
 
 ## Vertical jump: countermovement jump
 
-Each light line connects one participant's before and after average. The dark line shows that group's average.
+Light-blue lines and points show control participants, lime shows plyometric jump training, and thicker white lines show group means.
 
-![Participant-level countermovement jump height before and after training, separated by maturity and training group.](images/cmj-before-after.svg){fig-alt="Four-panel connected-dot graph of individual countermovement jump heights before and after training. Panels compare control and plyometric training groups within pre- and post-PHV maturity groups; thin lines are participants and dark lines are group means."}
+<p class="chart-takeaway"><strong>Takeaway:</strong> Mean CMJ height rose in all four groups, from +0.70 cm in pre-PHV control to +1.10 cm in post-PHV PJT; the paper found no significant CMJ group-by-time effect (p = .68).</p>
+
+![Participant-level countermovement jump height before and after training, separated by maturity and training group.](images/cmj-before-after.svg){fig-alt="Four-panel connected-dot graph of individual countermovement jump heights before and after training. Light-blue lines and points show control participants, lime shows plyometric jump training, and thicker white lines show group means. Panels compare pre- and post-PHV groups."}
 
 ## Broad jump
 
-![Participant-level broad jump distance before and after training, separated by maturity and training group.](images/broad-jump-before-after.svg){fig-alt="Four-panel connected-dot graph of individual broad jump distances before and after training. Panels compare control and plyometric training groups within pre- and post-PHV maturity groups; thin lines are participants and dark lines are group means."}
+<p class="chart-takeaway"><strong>Takeaway:</strong> Mean broad-jump distance increased in all four groups; the PJT groups gained 12.95 cm (pre-PHV) and 12.05 cm (post-PHV), compared with 4.71 cm and 6.20 cm in controls.</p>
+
+![Participant-level broad jump distance before and after training, separated by maturity and training group.](images/broad-jump-before-after.svg){fig-alt="Four-panel connected-dot graph of individual broad-jump distances before and after training. Light-blue lines and points show control participants, lime shows plyometric jump training, and thicker white lines show group means. Panels compare pre- and post-PHV groups."}
 
 ## Distribution of individual changes
 
 Each dot represents one participant's change; diamonds show group means. The dashed vertical line at zero marks no change. Positive values mean a higher CMJ or farther broad jump after the study period; negative values mean a lower value.
 
-![Individual changes in countermovement jump height and broad jump distance, by maturity and training group.](images/individual-jump-improvements.svg){fig-alt="Dot distributions of individual after-minus-before changes for countermovement jump and broad jump. Rows separate pre- and post-PHV control and plyometric training groups. The dashed line marks zero change and diamonds mark group means."}
+<p class="chart-takeaway"><strong>Takeaway:</strong> In the paired data, 31 of 37 participants increased their broad-jump distance and 26 of 37 increased CMJ height.</p>
+
+![Individual changes in countermovement jump height and broad jump distance, by maturity and training group.](images/individual-jump-improvements.svg){fig-alt="Dot distributions of individual after-minus-before changes for CMJ and broad jump. Light-blue dots are control participants, lime dots are PJT participants, and white diamonds are group means. Rows separate pre- and post-PHV groups; the dashed line marks zero change."}
 
 ## Group summaries
 
@@ -33,4 +39,4 @@ Values are group means of participant-level trial averages. “Improved” count
 | Post-PHV | Control | 10 | 31.23 → 31.96 | 6/10 | 224.25 → 230.45 | 8/10 |
 | Post-PHV | PJT | 10 | 31.75 → 32.85 | 8/10 | 220.95 → 233.00 | 9/10 |
 
-These are descriptive comparisons, and individual results vary within every group. The study reported no significant time-by-intervention-by-maturity interaction for any outcome; the observed changes alone do not show that PJT caused the differences.
+These are descriptive comparisons, and individual results vary within every group. The paper reported no significant time-by-intervention-by-maturity interaction for any outcome; this means it did not detect maturity-related differences in training effects, not that there was no overall training effect.
